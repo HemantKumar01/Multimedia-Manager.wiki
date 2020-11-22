@@ -3,7 +3,7 @@ Welcome to the multimediaManager wiki!
 
 ## INFO
 
-![Screenshot-HomePage](/screenshots/multiManaScreen.png?raw=true)
+![Screenshot-HomePage](https://github.com/HemantKumar01/Multimedia-Manager/blob/master/screenshots/multiManaScreen.png?raw=true)
 
 Multimedia Manager is a node and electron based complete standalone application for the following functions-
 
@@ -13,7 +13,7 @@ Multimedia Manager is a node and electron based complete standalone application 
     images from all the selected folders for images, add them to an array and match each array 
     with each other, for any difference( if not found then it will delete one if the image)
       
-    ![Screenshot-HomePage](/screenshots/multiManaScreen2.png?raw=true)
+![Screenshot-HomePage](https://github.com/HemantKumar01/Multimedia-Manager/blob/master/screenshots/multiManaScreen2.png?raw=true)
 * ### Sorting images and videos
 
     You can again select as many folders as you want, select or create separate folders for  
@@ -21,7 +21,7 @@ Multimedia Manager is a node and electron based complete standalone application 
     scan images from all the selected folders for images and videos, add them to an array and
     Sort them in separate selected folders.
       
-    ![Screenshot-HomePage](/screenshots/multiManaScreen3.png?raw=true)
+![Screenshot-HomePage](https://github.com/HemantKumar01/Multimedia-Manager/blob/master/screenshots/multiManaScreen3.png?raw=true)
 ## Pros
 1. Very fast processing
 2. Nice GUI(any other suggestion will be appreciated)
